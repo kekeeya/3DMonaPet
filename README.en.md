@@ -22,7 +22,7 @@
 | | Mac | Windows |
 |---|---|---|
 | System | **macOS 13 or later** (music recognition needs 14.2) | **Windows 10 or 11 (64-bit)** |
-| Download | `MonaPet_x.y.z_*.dmg` | `MonaPet.exe` |
+| Download | `MonaPet_x.y.z_*.dmg` | `MonaPet-x.y.z-win-x64.zip` |
 | Dependencies | None | None |
 
 Download both from **[Releases](https://github.com/kekeeya/3DMonaPet/releases)**. If something goes wrong, please open an issue.
@@ -44,8 +44,8 @@ This project has no Apple developer certificate, so macOS says it cannot verify 
 
 ### Windows
 
-1. Download `MonaPet.exe` and put it in a folder where it can stay
-2. Double-click to open it. **The first time, Windows may block it; allow it as below**
+1. Download the `.zip` and **extract it to a folder where it can stay**
+2. Double-click `MonaPet.exe` to open it. **The first time, Windows may block it; allow it as below**
 
 This project has no code signing certificate, so you may see "Windows protected your PC". Make sure the file came from this repository's Releases, then click **More info → Run anyway**.
 

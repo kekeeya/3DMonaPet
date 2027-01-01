@@ -22,7 +22,7 @@
 | 项目 | Mac | Windows |
 |---|---|---|
 | 系统 | **macOS 13 或更高**（音乐识别需要 14.2） | **Windows 10 或 11（64 位）** |
-| 下载 | `MonaPet_x.y.z_*.dmg` | `MonaPet.exe` |
+| 下载 | `MonaPet_x.y.z_*.dmg` | `MonaPet-x.y.z-win-x64.zip` |
 | 依赖 | 无 | 无 |
 
 都从 **[Releases](https://github.com/kekeeya/3DMonaPet/releases)** 下载。遇到问题欢迎开 issue。
@@ -44,8 +44,8 @@
 
 ### Windows
 
-1. 下载 `MonaPet.exe`，放到一个固定的文件夹里
-2. 双击打开 —— **第一次可能会被拦下，按下面放行**
+1. 下载 `.zip`，**解压到一个固定的文件夹里**
+2. 双击 `MonaPet.exe` 打开 —— **第一次可能会被拦下，按下面放行**
 
 本项目没有代码签名证书，所以可能会出现「Windows 已保护你的电脑」。请先确认文件是从本仓库的 Releases 下载的，然后点 **「更多信息」→「仍要运行」**。
 
