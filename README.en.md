@@ -63,7 +63,8 @@ Turn off "Launch at Login" in the settings, quit, then delete the app. To remove
 
 ## 📦 Source code
 
-This is the **source code of the native Mac version** (Rust + Metal + AppKit), in `native/`. See [native/README.md](native/README.md) for how to build it.
+- **Mac**: in `native/` on this branch (Rust + Metal + AppKit). See [native/README.md](native/README.md) for how to build it
+- **Windows**: on the [windows_native](https://github.com/kekeeya/3DMonaPet/tree/windows_native) branch (Rust + Direct3D 11)
 
 > **⚠️ A fresh clone does not build**
 >

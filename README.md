@@ -63,7 +63,8 @@ Mona 会出现在桌面上，同时 Mac 的**菜单栏**或 Windows 的**托盘*
 
 ## 📦 关于源码
 
-这里放的是 **Mac 原生版的源代码**（Rust + Metal + AppKit），在 `native/` 目录，编译方法见 [native/README.md](native/README.md)。
+- **Mac 版**：就在本分支的 `native/` 目录（Rust + Metal + AppKit），编译方法见 [native/README.md](native/README.md)
+- **Windows 版**：在 [windows_native](https://github.com/kekeeya/3DMonaPet/tree/windows_native) 分支（Rust + Direct3D 11）
 
 > **⚠️ 直接 clone 下来是构建不过的**
 >
