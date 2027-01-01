@@ -1,0 +1,51 @@
+[
+  {
+    "name": "walk",
+    "loop": true,
+    "wide": false,
+    "ownsGaze": false,
+    "duration": 1
+  },
+  {
+    "name": "proud",
+    "loop": false,
+    "wide": false,
+    "ownsGaze": true,
+    "duration": 5
+  },
+  {
+    "name": "idle2",
+    "loop": true,
+    "wide": false,
+    "ownsGaze": false,
+    "duration": 7.8
+  },
+  {
+    "name": "scratch",
+    "loop": false,
+    "wide": false,
+    "ownsGaze": true,
+    "duration": 2.4
+  },
+  {
+    "name": "run",
+    "loop": true,
+    "wide": false,
+    "ownsGaze": true,
+    "duration": 0.4
+  },
+  {
+    "name": "sitting",
+    "loop": true,
+    "wide": false,
+    "ownsGaze": true,
+    "duration": 4.1
+  },
+  {
+    "name": "sitUp",
+    "loop": false,
+    "wide": false,
+    "ownsGaze": false,
+    "duration": 10
+  }
+]
