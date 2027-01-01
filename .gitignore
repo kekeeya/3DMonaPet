@@ -1,0 +1,5 @@
+target/
+
+# The model and the motion from Mixamo: packed into the app, never in the repository
+*.vrm
+assets/imported/*.vrma
