@@ -22,14 +22,14 @@
 | | Mac | Windows |
 |---|---|---|
 | System | **macOS 13 or later** (music recognition needs 14.2) | **Windows 10 or 11 (64-bit)** |
-| Download | `MonaPet_x.y.z_*.dmg` | `MonaPet-x.y.z-win-x64.zip` |
+| Download | `MonaPet_x.y.z_universal.dmg` | `MonaPet-x.y.z-win-x64.zip` |
 | Dependencies | None | None |
 
 Download both from **[Releases](https://github.com/kekeeya/3DMonaPet/releases)**. If something goes wrong, please open an issue.
 
 ### Mac
 
-1. Download the `.dmg`: `aarch64` in its name is for Apple Silicon, `x64` is for Intel
+1. Download the `.dmg`, for Apple Silicon and Intel alike
 2. Open it and drag **MonaPet** into **Applications**
 3. Double-click to open it. **The first time, macOS blocks it; allow it as below**
 

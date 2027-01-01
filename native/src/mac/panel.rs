@@ -27,6 +27,8 @@ const TITLE: f64 = 36.0;
 /// its top to where the middle of them nearly is.
 const LIGHTS: (f64, f64) = (13.0, 20.0);
 const CARD: f64 = 472.0;
+/// The app's own page, opened in the browser from the foot of the window.
+const HOME: &str = "https://github.com/kekeeya/3DMonaPet";
 const HEAD: f64 = 60.0;
 const LINE: f64 = 53.0;
 /// The size the pet first is, which has a dot by the slider.
@@ -62,6 +64,7 @@ enum Spot {
     Place(IconPlace),
     List(List),
     Shortcut(Action),
+    Home,
     Policy,
     About,
 }
@@ -69,7 +72,7 @@ enum Spot {
 impl Spot {
     /// Words underlined, with a hand for a cursor over them.
     fn is_link(self) -> bool {
-        matches!(self, Spot::Policy | Spot::About)
+        matches!(self, Spot::Home | Spot::Policy | Spot::About)
     }
 }
 
@@ -402,6 +405,7 @@ pub fn changed() {
 enum Do {
     Change(Box<dyn FnOnce(&mut Settings)>),
     Login(bool),
+    Home,
     About,
     Policy,
     Choose(List, Area),
@@ -417,6 +421,11 @@ fn carry_out(what: Option<Do>) {
                 panel.login = login::starts();
                 panel.redraw();
             });
+        }
+        Do::Home => {
+            if let Some(url) = NSURL::URLWithString(ns_string!(HOME)) {
+                NSWorkspace::sharedWorkspace().openURL(&url);
+            }
         }
         Do::About => host::about(),
         Do::Policy => {
@@ -564,6 +573,7 @@ impl Panel {
             Spot::Music(music) => Some(Do::Change(Box::new(move |s| s.music = music))),
             Spot::Place(place) => Some(Do::Change(Box::new(move |s| s.icon_place = place))),
             Spot::List(list) => Some(Do::Choose(list, self.area_of(spot))),
+            Spot::Home => Some(Do::Home),
             Spot::About => Some(Do::About),
             Spot::Policy => Some(Do::Policy),
             Spot::Shortcut(action) => {
@@ -734,6 +744,7 @@ impl Panel {
                         };
                         (NSAccessibilityButtonRole, name, sys::text(&shown(&settings, w, self.asking, action).0).into())
                     }
+                    Spot::Home => (NSAccessibilityLinkRole, "MonaPet", sys::text(app::VERSION).into()),
                     Spot::About => (NSAccessibilityButtonRole, w.about, sys::text("").into()),
                     Spot::Policy => (NSAccessibilityButtonRole, policy::name(app::language(&settings)), sys::text("").into()),
                 };
@@ -896,7 +907,7 @@ impl Sheet<'_> {
 
         let version = format!("MonaPet {}", app::VERSION);
         let between = "\u{2002}|\u{2002}";
-        let parts: [(&str, Option<Spot>); 5] = [(&version, None), (between, None), (policy::name(self.look.language), Some(Spot::Policy)), (between, None), (w.about, Some(Spot::About))];
+        let parts: [(&str, Option<Spot>); 5] = [(&version, Some(Spot::Home)), (between, None), (policy::name(self.look.language), Some(Spot::Policy)), (between, None), (w.about, Some(Spot::About))];
         let parts = parts.map(|(words, spot)| (self.text(words, 12.0, 400), spot));
         let mut x = (SIZE.0 - parts.iter().map(|(line, _)| line.width).sum::<f64>()) / 2.0;
         for (line, spot) in &parts {

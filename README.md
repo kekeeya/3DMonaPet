@@ -22,14 +22,14 @@
 | 项目 | Mac | Windows |
 |---|---|---|
 | 系统 | **macOS 13 或更高**（音乐识别需要 14.2） | **Windows 10 或 11（64 位）** |
-| 下载 | `MonaPet_x.y.z_*.dmg` | `MonaPet-x.y.z-win-x64.zip` |
+| 下载 | `MonaPet_x.y.z_universal.dmg` | `MonaPet-x.y.z-win-x64.zip` |
 | 依赖 | 无 | 无 |
 
 都从 **[Releases](https://github.com/kekeeya/3DMonaPet/releases)** 下载。遇到问题欢迎开 issue。
 
 ### Mac
 
-1. 下载 `.dmg`：文件名带 `aarch64` 的用于 Apple Silicon，带 `x64` 的用于 Intel
+1. 下载 `.dmg`，Apple Silicon 和 Intel 通用
 2. 双击挂载，把 **MonaPet** 拖进 **应用程序**
 3. 双击打开 —— **第一次会被拦下，按下面放行**
 
